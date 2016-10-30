@@ -16,6 +16,19 @@ Note: If the attribute exists, it will be replaced by the new one. Al replacemen
 ## TID with LIST
 Replace the tag content of the tag with a copy for every item in the list, this is a **for bucle**. In every iteration will replace the data in the item.
 
+<tag tid="VAR">...</tag>
+
+Example: 
+
+```
+dictionary:   ["numbers": [1, 2, 3]
+template:     <div tid="numbers"><span tid="value"></span></div>
+result:  <div><span>1</span><span>2</span><span>3</span></div>
+```
+
+
+
+
 ## TID with DICTIONARY
 This replaces the variables in the content of the tag with the data of the dictionary. Any item of the dictionary can be another dictionary, vars or lists.
 
@@ -63,6 +76,21 @@ Strings exect in JSID are HTML escaped, the JSID are not escaped.
 * **raw**: doesn't escape the string.
 * **urlescape**: escape the string using URL encoding format.
 * **htmlescape**: escape the string using HTML encoding, default for non JSID data.
+
+## Numer format
+Format a double value with a divise. The format is:
+
+VARIABLE:format/es:€
+
+Example: 
+
+```
+dictionary:   ["total": 12345.4]
+template:     <span class"amount" tid="total:format/es: €"></span>
+result:       <span class"amount">12.345,40 €</span>
+```
+
+
 
 ## Boolean and other modifiers:
 
