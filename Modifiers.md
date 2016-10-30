@@ -63,8 +63,15 @@ Example:
 
 ```
 dictionary:   ["items": []]
-template:     <span tid="items:!empty">There are items</span><span tid="items:empty">There are not items.</span>
-result:       <span>There are not items.</span>
+template:
+	<h2 tid="items:!empty">There are items</h2>
+	<h2 tid="items:empty">There are not items.</h2>
+	<div tid="items">
+		<span tid="id></span>: <span tid="title"></span>
+	</div>
+
+result:
+       <h2>There are not items.</h2>
 ```
 
 
