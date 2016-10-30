@@ -47,7 +47,7 @@ result:       <span class"amount">12.345,40 €</span>
 
 
 ## Conditionals
-There are not classic condicional in Brillant, but you can select witch text will be rendered using the next modifiers.
+There are not classic condicional in Brilliant, but you can select witch text will be rendered using the next modifiers.
 
 
 * **empty**: Include the tag if the variable is empty (for list).
@@ -59,5 +59,12 @@ There are not classic condicional in Brillant, but you can select witch text wil
 * **true**: Include the tag if the variable is true or has something.
 * **false**: Include the tag if the variable is false or has nothing.
 
+Example: 
+
+```
+dictionary:   ["items": []]
+template:     <span tid="items:!empty">There are items</span><span tid="items:empty">There are not items.</span>
+result:       <span>There are not items.</span>
+```
 
 
