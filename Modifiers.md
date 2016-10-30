@@ -1,5 +1,11 @@
 # Modifiers
-It changes the variable content or action over the tag. Format VARIABLE:MODIFIER1:MODIFIER2...
+Change the presentation of the information or take actions like condiciontals.
+It can be used in TID and AID, but not in JSID.
+
+The estructure is:
+
+tid="var:modifier1:modifier2:morifier3..."
+aid="var:modifier1:modifier2:modifier3...:
 
 ## String modifiers
 Change the string result:
@@ -40,13 +46,16 @@ result:       <span class"amount">12.345,40 €</span>
 ```
 
 
+## Conditionals
+There are not classic condicional in Brillant, but you can select witch text will be rendered using the next modifiers.
 
-## Boolean and other modifiers:
 
 * **empty**: Include the tag if the variable is empty (for list).
 * **!empty**: Include the tag if the variable is not empty (for list).
 * **!nil**: Include the tag if the variable is not nil.
 * **nil**: Include the tag if the variable is nil.
+
+
 * **true**: Include the tag if the variable is true or has something.
 * **false**: Include the tag if the variable is false or has nothing.
 
