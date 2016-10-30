@@ -48,6 +48,20 @@ dictionary:   ["js": "var id=10;"]
 template:     <script jsid="js"></script>
 result:       <script>var id=10;</script>
 ```
+# Basic
+* **templateLanguage**: Define the default language, currency and number format. Use a Locale value like "es_ES".
+* **templatePath**: The path where the templates are.
+* **data**: The data to merge with the template.
+
+Example:
+
+```Swift
+var templateData = (
+	templateLanguage: "es_ES",
+	templatePath: "/var/www/templates",
+	data: ["js": "var id=10;"]
+)
+```
 
 # Modifiers
 It changes the variable content or action over the tag. Format VARIABLE:MODIFIER1:MODIFIER2...
