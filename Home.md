@@ -1,5 +1,62 @@
-Data dictionary example:
-======
+## Attribute replace "aid"
+
+AID replaces an attribute with a variable content, the replacement has two parts, first is variable name and second the attribute to be replaced.
+
+<tag aid="VAR:ATTRIBUTE">
+
+Example: 
+
+```
+dictionary:   ["description": "text description with < 160 characters"]
+template:     <meta type="description" aid="description:content">
+result:  <meta type="description" content="text description with &lt; 160 characters">
+```
+Note: If the attribute exists, it will be replaced by the new one. Al replacements except in JSID are escaped for HTML.
+
+## TID with LIST
+Replace the tag content of the tag with a copy for every item in the list, this is a **for bucle**. In every iteration will replace the data in the item.
+
+## TID with DICTIONARY
+This replaces the variables in the content of the tag with the data of the dictionary. Any item of the dictionary can be another dictionary, vars or lists.
+
+## TID with variable
+Replace the content of the tag with the value of the variable.
+
+
+## JSID
+Replace the content of the tag script with the content of the variable without escape it.
+
+<script jsid="VAR"></script>
+
+Example: 
+
+```
+dictionary:   ["js": "var id=10;"]
+template:     <script jsid="js"></script>
+result:       <script>var id=10;</script>
+```
+
+# Modificadores
+
+upper
+lower
+cap
+fullcap
+fullcapES
+date/es_ES
+time
+raw
+urlescape
+htmlescape
+empty
+!empty
+true
+false
+
+
+
+
+## Data dictionary example
 
 ```Swift
 var data: [String: Any?] = [
@@ -20,11 +77,10 @@ var data: [String: Any?] = [
 ]
 ```
 
-HTML Example
-===
+## HTML Example
 
 ```HTML
-<html lang="erns">
+<html aid="lang:lang">
 <head>
      <title tid="title"></title>
      <meta name="keywords" aid="keywords:content:lower">
