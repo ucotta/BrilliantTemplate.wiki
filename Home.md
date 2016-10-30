@@ -17,9 +17,11 @@ AID replaces an attribute with a variable content, the replacement has two parts
 Example: 
 
 ```
-dictionary:   ["description": "text description with < 160 characters"]
-template:     <meta type="description" aid="description:content">
-result:  <meta type="description" content="text description with &lt; 160 characters">
+dictionary:   ["description": "text description < 160 characters"]
+template:     
+	<meta type="description" aid="description:content">
+result:
+	<meta type="description" content="text description &lt; 160 characters">
 ```
 Note: If the attribute exists, it will be replaced by the new one. Al replacements except in JSID are escaped for HTML.
 
