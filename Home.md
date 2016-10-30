@@ -77,16 +77,16 @@ Strings exect in JSID are HTML escaped, the JSID are not escaped.
 * **urlescape**: escape the string using URL encoding format.
 * **htmlescape**: escape the string using HTML encoding, default for non JSID data.
 
-## Numer format
-Format a double value with a divise. The format is:
+## Currency format
+Format a double value as a currency with divise symbol.:
 
-VARIABLE:format/es:€
+* **currency/locale**: Format a amount with locale format using symbol.
 
 Example: 
 
 ```
 dictionary:   ["total": 12345.4]
-template:     <span class"amount" tid="total:format/es: €"></span>
+template:     <span class"amount" tid="total:currency/es_ES"></span>
 result:       <span class"amount">12.345,40 €</span>
 ```
 
