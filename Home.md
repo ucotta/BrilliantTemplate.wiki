@@ -1,3 +1,13 @@
+# Requirements
+This package uses HTML Entities parser by IBM-Swift.
+https://github.com/IBM-Swift/swift-html-entities
+For safe scape HTML entities.
+ 
+
+
+
+# The replacements
+
 ## Attribute replace "aid"
 
 AID replaces an attribute with a variable content, the replacement has two parts, first is variable name and second the attribute to be replaced.
