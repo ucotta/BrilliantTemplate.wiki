@@ -32,13 +32,27 @@ Strings exect in JSID are HTML escaped, the JSID are not escaped.
 * **urlescape**: escape the string using URL encoding format.
 * **htmlescape**: escape the string using HTML encoding, default for non JSID data.
 
-## Currency format
-Format a double value as a currency with divise symbol.:
+## Number/Currency format
 
-* **currency/locale**: Format an amount with locale format using symbol.
+* **currency**: Format an amount with locale format using symbol.
+* **currency/locale**: Format an amount with locale format using symbol (ex: currency/es_ES).
+* **decimal**: Format a number with .decimal NumberFormatter format using current locale.
+* **decimal/locale**: Format a number with .decimal NumberFormatter format using custom locale.
+* **decimal/locale/fractions**: Format a number with .decimal NumberFormatter format using custom locale and with a fixed number or fractions numbers.
 
-Example: 
+Example filters:
+```
+Default locale with en_US and value = 1020.30
 
+value/currency = $1,020.30
+value/currency/es_ES = 1.020,30 €
+value/decimal = 1,020.30
+value/decimal/es_ES = 1.020,30
+value/decimal/es_ES/4 = 1.020,3000
+value/decimal/en_US/0 - 1,020
+```
+
+Full example:
 ```
 dictionary:   ["total": 12345.4]
 template:     <span class"amount" tid="total:currency/es_ES"></span>
