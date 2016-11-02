@@ -1,13 +1,13 @@
-# Modifiers
+# Filters
 Change the presentation of the information or take actions like condiciontals.
 It can be used in TID and AID, but not in JSID.
 
 The estructure is:
 
-tid="var:modifier1:modifier2:morifier3..."
-aid="var:modifier1:modifier2:modifier3...:
+tid="var:filter1:filter2:filter3..."
+aid="var:filter1:filter2:filter3...:
 
-## String modifiers
+## String filters
 Change the string result:
 
 * **upper**: to upper case
@@ -17,7 +17,7 @@ Change the string result:
 * **fullcapES**: capitalize all words after lower it with spaniard grammar rules. 
 Example: never capitalize some words like "de", "las murallas de ávila" will be trasformed in "Las Murallas de Ávila")
 
-## Date modifiers
+## Date filters
 The date are show in en_US format with this format:  mm/dd/yyyy hh:mm:ss.
 
 * **date**: return only DATE part of a date, for example 10/22/2016
@@ -61,7 +61,7 @@ result:       <span class"amount">12.345,40 €</span>
 
 
 ## Conditionals
-There are not classic condicional in Brilliant, but you can select witch text will be rendered using the next modifiers.
+There are not classic condicional in Brilliant, but you can select witch text will be rendered using the next filters.
 
 
 * **empty**: Include the tag if the variable is empty (for list).
@@ -87,5 +87,4 @@ template:
 result:
        <h2>There are not items.</h2>
 ```
-
 
