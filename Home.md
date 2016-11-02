@@ -77,7 +77,7 @@ var templateData = (
 
 # Filters
 It changes the variable content or action over the tag. 
-More information in the section[filters](filter).
+More information in the section: **[filter](Filters)**.
 
 ## Data dictionary example
 
@@ -152,4 +152,3 @@ var data: [String: Any?] = [
 ```
 
 Syntax
-
