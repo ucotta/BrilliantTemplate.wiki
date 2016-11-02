@@ -1,5 +1,4 @@
-# Filters
-Change the presentation of the information or take actions like condiciontals.
+The filters change the presentation of the information or take actions like condiciontals.
 It can be used in TID and AID, but not in JSID.
 
 The estructure is:
