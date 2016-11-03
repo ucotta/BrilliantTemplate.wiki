@@ -12,9 +12,9 @@ brew install libxml2
 ```
 
 *Open project settings*:
-* In *Other Linker flags* in *targets* add -lxml2
-* In *Header Search Paths* in *targets* add $(SDKROOT)/usr/include/libxml2
-* In *Objective-C Bridging Header* in *targets* add $PROJECT_DIR/Sources/Bridging-Header.h
+* In *Other Linker flags* in *Kanna* add -lxml2
+* In *Header Search Paths* in *Kanna and your project* add $(SDKROOT)/usr/include/libxml2
+* In *Objective-C Bridging Header* in *Kanna* add $PROJECT_DIR/Sources/Bridging-Header.h
 * Check in your directory Sources contains a file named, create it is it necessary.
 * Add the next content to your new Bridging-Header.h
 
