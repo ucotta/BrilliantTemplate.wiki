@@ -1,4 +1,4 @@
-# Dependencies to use this library
+# Prerequisites and setup
 
 First of all, you have to know this library uses [Kanna by Tin Kijyun](https://github.com/tid-kijyun/Kanna) to parse the HTML, I made some changes to duplicate HTML nodes for iteration.
 
