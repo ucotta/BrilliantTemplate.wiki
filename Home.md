@@ -3,6 +3,8 @@ This package uses HTML Entities parser by IBM-Swift.
 https://github.com/IBM-Swift/swift-html-entities
 For safe scape HTML entities.
  
+# This wiki is very poor documented, I wrote this wiki on the fly in a brain storm/
+I will reorganice and redocument it the next week.
 
 
 
