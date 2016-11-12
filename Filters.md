@@ -23,6 +23,7 @@ The date are show in en_US format with this format:  mm/dd/yyyy hh:mm:ss.
 
 * **date**: return only DATE part of a date, for example 10/22/2016
 * **time**: return time, example: 12:33:44
+* **datetime**: return date and time (default)
 * **full, long, medium, short** for use Date and Time specified by DateFormatter
 * **ISO8601**: Use the ISO8601 format, example: **2015-01-01T10:20:30.000Z**
 * **RFC2616**: Use the RFC2616 format, example: **Thu, 20-Oct-2016 04:32:47 GMT**
