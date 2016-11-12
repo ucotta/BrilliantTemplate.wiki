@@ -64,8 +64,8 @@ There are not classic condicional in Brilliant, but you can select witch text wi
 
 
 * **empty**: Include the tag if the variable is empty (for list).
-* **!empty**: Include the tag if the variable is not empty (for list).
-* **!nil**: Include the tag if the variable is not nil.
+* **noempty**: Include the tag if the variable is not empty (for list).
+* **nonil**: Include the tag if the variable is not nil.
 * **nil**: Include the tag if the variable is nil.
 
 
