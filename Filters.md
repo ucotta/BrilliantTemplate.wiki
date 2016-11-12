@@ -26,8 +26,8 @@ The date are show in en_US format with this format:  mm/dd/yyyy hh:mm:ss.
 * **time**: return time, example: 12:33:44
 * **time/full time/long time/medium, time/short, time/none** to use a Time specified by DateFormatter 
 * **full, long, medium, short** for use Date and Time specified by DateFormatter
-* **iso8601**: Use the ISO8601 format, example: **2015-01-01T10:20:30.000Z**
-* **rfc2616**: Use the RFC2616 format, example: **Thu, 20-Oct-2016 04:32:47 GMT**
+* **ISO8601**: Use the ISO8601 format, example: **2015-01-01T10:20:30.000Z**
+* **RFC2616**: Use the RFC2616 format, example: **Thu, 20-Oct-2016 04:32:47 GMT**
 
 ## String escape
 Strings exect in JSID are HTML escaped, the JSID are not escaped.
