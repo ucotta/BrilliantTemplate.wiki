@@ -22,7 +22,10 @@ Change the string result:
 The date are show in en_US format with this format:  mm/dd/yyyy hh:mm:ss.
 
 * **date**: return only DATE part of a date, for example 10/22/2016
+* **date/full date/long date/medium, date/short, date/none** to use a Date specified by DateFormatter 
 * **time**: return time, example: 12:33:44
+* **time/full time/long time/medium, time/short, time/none** to use a Time specified by DateFormatter 
+* **full, long, medium, short** for use Date and Time specified by DateFormatter
 
 ## String escape
 Strings exect in JSID are HTML escaped, the JSID are not escaped.
