@@ -28,8 +28,8 @@ The date are show in en_US format with this format:  mm/dd/yyyy hh:mm:ss.
 Strings exect in JSID are HTML escaped, the JSID are not escaped.
 
 * **raw**: doesn't escape the string.
-* **urlescape**: escape the string using URL encoding format.
-* **htmlescape**: escape the string using HTML encoding, default for non JSID data.
+* **urlencode**: escape the string using URL encoding format.
+* **htmlencode**: escape the string using HTML encoding, default for non JSID data.
 
 ## Number/Currency format
 
