@@ -1,6 +1,5 @@
-#Internationalization
 
-BrilliantTemplate support Internationalization for dates, numbers and some attributes in Strings.
+BrilliantTemplate support Internationalization for **dates, numbers and some attributes in Strings**.
 
 ## String filters
 Change the string result:
